@@ -3,56 +3,56 @@
     "pool_address": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
     "dex": "Uniswap V3",
     "currency": "usd",
-    "liquidity_usd": 73989992.3208,
-    "cached_at": "2026-12-31T00:48:10.589384+00:00"
+    "liquidity_usd": 73054134.5215,
+    "cached_at": "2027-01-01T02:16:35.840502+00:00"
   },
   "0xb50721bcf8d664c30412cfbc6cf7a15145234ad1": {
     "pool_address": "0x59354356ec5d56306791873f567d61ebf11dfbd5",
     "dex": "Uniswap V3",
     "currency": "token",
-    "liquidity_usd": 21244.8565,
-    "cached_at": "2026-12-31T00:48:16.706309+00:00"
+    "liquidity_usd": 20481.1245,
+    "cached_at": "2027-01-01T02:16:41.318204+00:00"
   },
   "0x514910771af9ca656af840dff83e8264ecf986ca": {
     "pool_address": "0xa6cc3c2531fdaa6ae1a3ca84c2855806728693e8",
     "dex": "Uniswap V3",
     "currency": "token",
-    "liquidity_usd": 14736788.8501,
-    "cached_at": "2026-12-31T00:48:23.194797+00:00"
+    "liquidity_usd": 14096640.5241,
+    "cached_at": "2027-01-01T02:16:46.984399+00:00"
   },
   "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9": {
     "pool_address": "0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb",
     "dex": "Uniswap V3",
     "currency": "token",
-    "liquidity_usd": 4909850.1141,
-    "cached_at": "2026-12-31T00:49:33.992672+00:00"
+    "liquidity_usd": 4714521.8083,
+    "cached_at": "2027-01-01T02:17:57.340824+00:00"
   },
   "0x455e53cbb86018ac2b8092fdcd39d8444affc3f6": {
     "pool_address": "0x88ada7b1dd1c728ea87404cea7a0780139eb35d1",
     "dex": "Uniswap V3",
     "currency": "token",
-    "liquidity_usd": 36033.3909,
-    "cached_at": "2026-12-31T00:50:10.253348+00:00"
+    "liquidity_usd": 33458.932,
+    "cached_at": "2027-01-01T02:18:02.952290+00:00"
   },
   "0x5a98fcbea516cf06857215779fd812ca3bef1b32": {
     "pool_address": "0xa3f558aebaecaf0e11ca4b2199cc5ed341edfd74",
     "dex": "Uniswap V3",
     "currency": "token",
-    "liquidity_usd": 1421915.1252,
-    "cached_at": "2026-12-31T00:50:46.273186+00:00"
+    "liquidity_usd": 1310317.8358,
+    "cached_at": "2027-01-01T02:18:38.241312+00:00"
   },
   "0xff20817765cb7f73d4bde2e66e067e58d11095c2": {
     "pool_address": "0x08650bb9dc722c9c8c62e79c2bafa2d3fc5b3293",
     "dex": "Uniswap V2",
     "currency": "token",
-    "liquidity_usd": 39029.4092,
-    "cached_at": "2026-12-31T00:51:22.080499+00:00"
+    "liquidity_usd": 40046.708,
+    "cached_at": "2027-01-01T02:19:13.597030+00:00"
   },
   "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984": {
     "pool_address": "0x1d42064fc4beb5f8aaf85f4617ae8b3b5b8bd801",
     "dex": "Uniswap V3",
     "currency": "token",
-    "liquidity_usd": 10641188.9506,
-    "cached_at": "2026-12-31T00:49:28.658861+00:00"
+    "liquidity_usd": 10261902.1343,
+    "cached_at": "2027-01-01T02:17:22.104394+00:00"
   }
 }
